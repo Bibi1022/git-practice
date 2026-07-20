@@ -1,0 +1,12 @@
+age=25
+name="小名"
+height=180.5
+is_student=True
+print(type(age))
+print(type(name))
+print(type(height))
+print(type(is_student))
+print(age.__class__)
+print(name.__class__)
+print(height.__class__)
+print(is_student.__class__)
